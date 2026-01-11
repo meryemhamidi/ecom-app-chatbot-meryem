@@ -1,0 +1,42 @@
+{
+  "section_profil_contact": {
+    "text": "MERYEM HAMIDI - FUTUR INGÉNIEUR EN INFORMATIQUE ET RÉSEAUX\n\nContact :\n+212 620-179120\nmeryemhamidi03@gmail.com\nCasablanca, Maroc\nLinkedIn: /meryem-hamidi\nPortfolio: https://meryemhamidi.netlify.app/",
+    "metadata": {
+      "page_number": 1,
+      "file_name": "cv.pdf",
+      "section": "Contact & Profil"
+    }
+  },
+  "section_competences_techniques": {
+    "text": "Compétences Techniques :\n- Intelligence Artificielle & Data Science: Machine Learning (ML), Deep Learning (DL), LLM (Large Language Models), RAG (Retrieval-Augmented Generation), Fine-Tuning, Agentic-AI, Prompt-Engineering\n- Langages: C, C++, C#, Java, Python, PHP, JavaScript\n- Web & Mobile: React.js, Vite, Angular, Flutter, Node.js, Express.js, Symfony, Django, Flask, J2EE, React Native, Android Studio (Java, Kotlin)\n- Bases de données: MongoDB, Firebase Firestore, MySQL, Oracle, Supabase\n- Systèmes & DevOps: Linux, Windows, Git, GitHub, Docker, Azure, Netlify, Railway, GitHub Actions (CI/CD)\n- Low-Code & Design: Mendix, UI/UX (Figma, Webflow, Canva)\n- Gestion de projet: Agile/Scrum, UML, Merise",
+    "metadata": {
+      "page_number": 1,
+      "file_name": "cv.pdf",
+      "section": "Compétences"
+    }
+  },
+  "section_experience_professionnelle": {
+    "text": "Expérience Professionnelle :\n\nStage de Fin d'Études (PFE) - G-FIT (Avril - Juin 2024) :\n- Développement d'une plateforme de gestion des ressources humaines (Freelance & CDI).\n- Technologies : Mendix (Low-code), intégration de fonctionnalités RH, tests fonctionnels.\n\nStage Technique - G-FIT (Juillet - Août 2023) :\n- Développement d'une plateforme E-commerce complète.\n- Fonctionnalités : Suivi des commandes, facturation, notifications automatiques.\n- Modélisation UML et tests de fiabilité.",
+    "metadata": {
+      "page_number": 1,
+      "file_name": "cv.pdf",
+      "section": "Expériences"
+    }
+  },
+  "section_parcours_academique": {
+    "text": "Parcours Académique :\n- 2025 - En cours : Master MIAGE 12A - Intelligence Artificielle Appliquée (Double diplomation EMSI - Université Côte d'Azur).\n- 2021 - En cours : Cycle d'ingénierie en Informatique et Réseaux - Option MIAGE (EMSI - École Marocaine des Sciences de l'Ingénieur).\n- 2022 - 2025 : Licence Économie et Gestion (Faculté des Sciences Juridiques Économiques et Sociales AIN CHOCK).\n- 2020 - 2021 : Baccalauréat en Sciences Physique Chimie (BIOF) (Groupe Scolaire le Carrefour).",
+    "metadata": {
+      "page_number": 1,
+      "file_name": "cv.pdf",
+      "section": "Éducation"
+    }
+  },
+  "section_projets_acad_certificats": {
+    "text": "Projets Académiques & Certificats :\n\nProjets :\n- Projet MindFlow : Application mobile de bien-être assistée par IA (PFA) - Juin 2025.\n- Gestion de réservation de billets de cinéma en Java - Décembre 2024.\n- Implémentation de l'algorithme de Ford-Bellman en Java - Décembre 2024.\n\nLangues :\n- Arabe : Langue maternelle\n- Français : Niveau intermédiaire avancé\n- Anglais : Niveau intermédiaire\n\nIntérêts : Sports, Lecture et écriture, Musique.",
+    "metadata": {
+      "page_number": 1,
+      "file_name": "cv.pdf",
+      "section": "Projets et Divers"
+    }
+  }
+}
